@@ -1,0 +1,3 @@
+,marker,patient,code,modifier,qualifier,allowed_units,billed_units,transaction_date,icn,charge_amount,allowed_amount,paid_amount,payer,start_date,end_date,rendering_provider,payer_classification,was_forwarded,adj_0_amount,adj_0_code,adj_0_group,adj_1_amount,adj_1_code,adj_1_group,ref_0_qual,ref_0_value
+0,029712,Viraj Malladi,99205,25,HC,0,0,2024-10-17,ER90216195,300.0,257.4,197.4,UHC,2024-10-03,2024-10-03,,primary,False,60.0,3,PR,42.6,45,CO,6R,ZZZZZ026AC
+1,029712,Viraj Malladi,93306,,HC,0,0,2024-10-17,ER90216195,650.0,257.85,257.85,UHC,2024-10-03,2024-10-03,,primary,False,392.15,45,CO,,,,6R,ZZZZZ026AD

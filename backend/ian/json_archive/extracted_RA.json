@@ -1,0 +1,5546 @@
+[
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028870",
+                "status_code": "1",
+                "total_charge_amount": "750.00",
+                "payment_amount": "0",
+                "patient_responsibility": "265.77",
+                "claim_identification": "13",
+                "diagnosis_code": "ER10355745 0320866826"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "0",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "-650.00",
+                "paid_amount": "0",
+                "service_date": "HC:93306~DTM"
+            },
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "0",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "0",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "-166.32~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "-7.92~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "-250.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "-10.56~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "-91.53~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "166.32~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "7.92~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "251",
+                "adjustment_amount": "50.00~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "91.53~CAS"
+            }
+        ],
+        "file_name": "P87726D010745911U4043-TZ93783460-0.00-20240919-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "101.64~AMT"
+            }
+        ],
+        "file_name": "P95327D010745911U1247-000967835-158.36-20240918-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "COMMUNITY HEALTH CENTER NETWORK",
+            "id": "CHCN~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL, MD INC.",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "18.24~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "18.24~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "302.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "128.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "18.24~REF"
+            }
+        ],
+        "file_name": "PCHCN1D010745911U1269-121000350055852-396.46-20240918-COMMUNITY_HEALTH_CENTER_NETWORK-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "STATE OF CALIFORNIA - DEPARTMENT OF HEALTH CARE SERVICES",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "MAXWELL, ANDREW J MD INC",
+            "id": "010745911~REF"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "350.00~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "100.00~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "474.35~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "185.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "99.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "51.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "123.53~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "474.35~REF"
+            }
+        ],
+        "file_name": "P00148D010745911U1108-031361138-577.77-20240919-Medicaid_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028490",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "248.70",
+                "patient_responsibility": "27.63",
+                "claim_identification": "13",
+                "diagnosis_code": "EP24079263 0092086143"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "0",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "-650.00",
+                "paid_amount": "0",
+                "service_date": "HC:93306~DTM"
+            },
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "149.69",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "82.38",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "422.50~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "-1.06~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "-1.06~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "251",
+                "adjustment_amount": "-227.50"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "16.63~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "0.79~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "1.06~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "9.15~CAS"
+            }
+        ],
+        "file_name": "P87726D010745911U4100-TZ92374956-229.70-20240905-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CA MEDI-CAL",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "146.64"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "137",
+                "adjustment_amount": "-76.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "15.46"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "193.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "35.98"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "15.15"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "64.94"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6699-3250830197-76.00-20240909-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029479",
+                "status_code": "1",
+                "total_charge_amount": "920.00",
+                "payment_amount": "0",
+                "patient_responsibility": "576.70",
+                "claim_identification": "12",
+                "diagnosis_code": "2024250BR9055~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "5.97~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "318.01~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6616-9033827583-0.00-20240913-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITEDHEALTHCARE",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029393",
+                "status_code": "1",
+                "total_charge_amount": "1800.00",
+                "payment_amount": "503.73",
+                "patient_responsibility": "30.00",
+                "claim_identification": "OF",
+                "diagnosis_code": "24233143919"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.60~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "39.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "135.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "256.18~CAS"
+            }
+        ],
+        "file_name": "P39026D010745911U1678-VP2567055325-503.73-20240911-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "170.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "140.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "120.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "4",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "4",
+                "adjustment_amount": "25.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "100.00~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1234-20240925234855-0.00-20240925-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UMR",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029535",
+                "status_code": "1",
+                "total_charge_amount": "1187.00",
+                "payment_amount": "0",
+                "patient_responsibility": "641.16",
+                "claim_identification": "12",
+                "diagnosis_code": "24256407542"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.60~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "121.75~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "271.20~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "110.29~CAS"
+            }
+        ],
+        "file_name": "P39026D010745911U1568-CN22118096018564262751363-0.00-20240926-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UHC GOVERNMENT EMPLOYEES HEALTH ASSOC",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "169.16~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "25.15~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "39.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "135.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "256.18~REF"
+            }
+        ],
+        "file_name": "P39026D010745911U1647-VP2574558715-472.02-20240914-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UMR SUTTERSELECT",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029482",
+                "status_code": "1",
+                "total_charge_amount": "1220.00",
+                "payment_amount": "456.84",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "24249467271"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "169.16~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "271.20~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "95.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "25.15~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "89.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "254.24~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "71.89~CAS"
+            }
+        ],
+        "file_name": "P39026D010745911U1621-C101711097984534255043410-456.84-20240919-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029483",
+                "status_code": "1",
+                "total_charge_amount": "710.00",
+                "payment_amount": "272.63",
+                "patient_responsibility": "25.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024249CJ8481~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "9.25~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "155.19~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "161.51~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "26.43~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.67~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6550-3251399774-272.63-20240916-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029224",
+                "status_code": "1",
+                "total_charge_amount": "950.00",
+                "payment_amount": "284.50",
+                "patient_responsibility": "75.00",
+                "claim_identification": "12",
+                "diagnosis_code": "243888141701"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "B12",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "75.00~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "-650.00~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5594-24257B100000055400-284.50-20240917-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "COMMUNITY HEALTH CENTER NETWORK",
+            "id": "CHCN~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL, MD INC.",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            }
+        ],
+        "file_name": "PCHCN1D010745911U1282-121000350055608-1665.23-20240911-COMMUNITY_HEALTH_CENTER_NETWORK-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-186.32~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "97",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-63.11~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-290.50~AMT"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "252",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "252",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "252",
+                "adjustment_amount": "100.00~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5833-24249B10002261704133-0.00-20240905-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "98.81~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "10.12~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "15.45~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.45~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1544-02042691-3085.58-20240904-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "50.00~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5777-24253B10000007372017-0.00-20240909-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "JOHN MUIR HEALTH PHYSICIAN NETWORK",
+            "id": "680360801~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029324",
+                "status_code": "1",
+                "total_charge_amount": "350.00",
+                "payment_amount": "198.28",
+                "patient_responsibility": "15.00",
+                "claim_identification": "15",
+                "diagnosis_code": "10424643"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "136.72~CAS"
+            }
+        ],
+        "file_name": "PJMH01D010745911U616-2909647-198.28-20240923-John_Muir-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028870",
+                "status_code": "1",
+                "total_charge_amount": "190.00",
+                "payment_amount": "98.21",
+                "patient_responsibility": "35.11",
+                "claim_identification": "13",
+                "diagnosis_code": "ER10355745 0320866839"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:59:TC",
+                "billed_amount": "0",
+                "paid_amount": "166.32",
+                "service_date": "HC:93306:59"
+            },
+            {
+                "procedure_code": "HC:93005",
+                "billed_amount": "100.00",
+                "paid_amount": "7.92",
+                "service_date": "HC:93000~DTM"
+            },
+            {
+                "procedure_code": "HC:93010",
+                "billed_amount": "0",
+                "paid_amount": "10.56",
+                "service_date": "HC:93000"
+            },
+            {
+                "procedure_code": "HC:93306:59:26",
+                "billed_amount": "650.00",
+                "paid_amount": "91.53",
+                "service_date": "HC:93306:59~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-92.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "-250.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "10.56~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-483.68~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "-166.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "-10.56~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "558.47~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "10.56"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "56.68~REF"
+            }
+        ],
+        "file_name": "P87726D010745911U4021-TZ93783459-189.74-20240919-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UMR SUTTERSELECT",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029503",
+                "status_code": "1",
+                "total_charge_amount": "1120.00",
+                "payment_amount": "279.65",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "24256407528"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "111.40~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "153.01~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "122.28~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "51.60~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "113.55~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "89.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "233.19~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "54.78~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "36.52~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~CAS"
+            }
+        ],
+        "file_name": "P39026D010745911U1581-C101418096087994262758306-279.65-20240926-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028914",
+                "status_code": "2",
+                "total_charge_amount": "1080.00",
+                "payment_amount": "0",
+                "patient_responsibility": "20.00",
+                "claim_identification": "13",
+                "diagnosis_code": "EQ19971783 0202656288"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "23",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "27",
+                "adjustment_amount": "20.00~CAS"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "23",
+                "adjustment_amount": "302.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "23",
+                "adjustment_amount": "128.00~REF"
+            }
+        ],
+        "file_name": "P87726D010745911U4069-TZ92374957-0.00-20240905-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HILL PHYSICIANS MEDICAL GROUP INC",
+            "id": "CHC~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "260.00~LQ"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "260.00~LQ"
+            }
+        ],
+        "file_name": "P10046D010745911U445-96003219-0.00-20240916-Hill_Physicians_Medical_Group-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "104.68~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "63.11~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "115.04~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "155.69~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "116.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "46.16~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "86.68~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5440-24271B100000201800-432.50-20241001-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029374",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "551.96",
+                "patient_responsibility": "91.99",
+                "claim_identification": "13",
+                "diagnosis_code": "ENPDGTMSD0000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.97~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "291.11~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "73.97~CAS"
+            }
+        ],
+        "file_name": "P60054D838752500U1867-824248000255082-551.96-20240909-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "13.14~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1491-02061171-2520.78-20240925-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+            "id": "807050000000000~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VLY PED CAR",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "4",
+                "adjustment_amount": "140.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "89.76~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "111.39~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "39.65~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "28.10~REF"
+            }
+        ],
+        "file_name": "P62308D010745911U1445-240921090051759-482.84-20240925-CIGNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE OF ALL STATES",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029228",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "391.66",
+                "patient_responsibility": "72.97",
+                "claim_identification": "13",
+                "diagnosis_code": "ER59053638 0166807535"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "166.32",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "91.53",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "30.00~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "16.21"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "101.13~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "3.08~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "3.30~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "2.11~CAS"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "-166.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.60~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "94",
+                "adjustment_amount": "-10.56~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "558.47~REF"
+            }
+        ],
+        "file_name": "P87726D010745911U3981-TZ95225644-925.39-20241003-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "HPSM1~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1477-02067681-620.98-20241002-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+            "id": "807050000000000~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VLY PED CAR",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029117",
+                "status_code": "1",
+                "total_charge_amount": "1075.00",
+                "payment_amount": "753.78",
+                "patient_responsibility": "83.75",
+                "claim_identification": "13",
+                "diagnosis_code": "7672419494584"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-31.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-153.02~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-53.26~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "-25.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "31.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "153.02~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "2.50~REF"
+            }
+        ],
+        "file_name": "P62308D010745911U1476-240907090051537-22.50-20240911-CIGNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "STATE OF CALIFORNIA - DEPARTMENT OF HEALTH CARE SERVICES",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "MAXWELL, ANDREW J MD INC",
+            "id": "010745911~REF"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "350.00~REF"
+            }
+        ],
+        "file_name": "P00148D010745911U1121-081895710-0.00-20240910-Medicaid_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029398",
+                "status_code": "1",
+                "total_charge_amount": "410.00",
+                "payment_amount": "201.74",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "EFY2GZQ7N0000"
+            },
+            {
+                "claim_number": "029415",
+                "status_code": "1",
+                "total_charge_amount": "350.00",
+                "payment_amount": "163.41",
+                "patient_responsibility": "20.00",
+                "claim_identification": "13",
+                "diagnosis_code": "EG37GV6B60000"
+            },
+            {
+                "claim_number": "029424",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "506.58",
+                "patient_responsibility": "10.00",
+                "claim_identification": "13",
+                "diagnosis_code": "ELPDGXQN40000"
+            },
+            {
+                "claim_number": "029423",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "506.58",
+                "patient_responsibility": "10.00",
+                "claim_identification": "13",
+                "diagnosis_code": "EM37GZTHY0000"
+            },
+            {
+                "claim_number": "RESAAD0001",
+                "status_code": "1",
+                "total_charge_amount": "1145.00",
+                "payment_amount": "307.60",
+                "patient_responsibility": "34.18",
+                "claim_identification": "13",
+                "diagnosis_code": "EPFDG19YT0000"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "84.91",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "166.59~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "21.67~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "166.59~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "166.59~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "246.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "83.28~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "93.44~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "73.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "166.59~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "246.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "83.28~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "93.44~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "73.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "247.57~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "555.65~CAS"
+            }
+        ],
+        "file_name": "P60054D838752500U1854-824255000296318-1685.91-20240916-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "95327~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "302.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "128.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "185.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "99.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "51.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "25.00~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1220-20241002225731-0.00-20241002-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029478",
+                "status_code": "1",
+                "total_charge_amount": "950.00",
+                "payment_amount": "597.92",
+                "patient_responsibility": "20.00",
+                "claim_identification": "13",
+                "diagnosis_code": "EDFDHB07M0000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "291.11~CAS"
+            }
+        ],
+        "file_name": "P60054D838752500U1836-824269000282843-597.92-20240930-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "FEP BASIC CLAIMS ACCOUNT-FACETS",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029542",
+                "status_code": "1",
+                "total_charge_amount": "350.00",
+                "payment_amount": "118.68",
+                "patient_responsibility": "45.00",
+                "claim_identification": "12",
+                "diagnosis_code": "244845073800"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "45.00~CAS"
+            }
+        ],
+        "file_name": "P94036D010745911U5528-24260B100023197000-118.68-20240918-Blue_Shield_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA",
+            "id": "62308~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "027895",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "772.53",
+                "patient_responsibility": "40.00",
+                "claim_identification": "13",
+                "diagnosis_code": "241854179201"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "-650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "-100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "31.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "153.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~REF"
+            }
+        ],
+        "file_name": "P62308D200003125278U657-601001007609-772.53-20241001-Cigna-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "44.78~CAS"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "B13",
+                "adjustment_amount": "40.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "230.42~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "339.51~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1504-02055161-1978.94-20240918-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029540",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "607.88",
+                "patient_responsibility": "30.00",
+                "claim_identification": "12",
+                "diagnosis_code": "244845074700"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "30.00~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "290.50~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "63.11~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5502-24261B100000203700-607.88-20240919-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "390.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "22.21~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "390.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "22.21~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "390.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "22.21~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1225-000968702-1431.96-20240925-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "STATE OF CALIFORNIA - DEPARTMENT OF HEALTH CARE SERVICES",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "MAXWELL, ANDREW J MD INC",
+            "id": "010745911~REF"
+        },
+        "claims": [],
+        "services": [
+            {
+                "procedure_code": "HC:93304",
+                "billed_amount": "185.00",
+                "paid_amount": "115.45",
+                "service_date": "HC:93304~CAS"
+            },
+            {
+                "procedure_code": "HC:93325",
+                "billed_amount": "99.00",
+                "paid_amount": "98.01",
+                "service_date": "HC:93325~CAS"
+            },
+            {
+                "procedure_code": "HC:93321",
+                "billed_amount": "51.00",
+                "paid_amount": "50.49",
+                "service_date": "HC:93321~CAS"
+            },
+            {
+                "procedure_code": "HC:93304",
+                "billed_amount": "170.00",
+                "paid_amount": "115.45",
+                "service_date": "HC:93304~CAS"
+            },
+            {
+                "procedure_code": "HC:93325",
+                "billed_amount": "140.00",
+                "paid_amount": "107.71",
+                "service_date": "HC:93325~CAS"
+            },
+            {
+                "procedure_code": "HC:93321",
+                "billed_amount": "120.00",
+                "paid_amount": "53.86",
+                "service_date": "HC:93321~CAS"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "31",
+                "adjustment_amount": "350.00~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "31",
+                "adjustment_amount": "650.00~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "31",
+                "adjustment_amount": "100.00~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "69.55~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "0.99~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "0.51~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "185.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "99.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "51.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "23.53~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "54.55~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "32.29~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "66.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "123.53~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "59.91~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "30.73"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "40.00~REF"
+            }
+        ],
+        "file_name": "P00148D010745911U1099-031365231-1474.00-20240926-Medicaid_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029296",
+                "status_code": "1",
+                "total_charge_amount": "140.00",
+                "payment_amount": "32.34",
+                "patient_responsibility": "13.86",
+                "claim_identification": "13",
+                "diagnosis_code": "ER16013609 0547399878"
+            },
+            {
+                "claim_number": "029296",
+                "status_code": "1",
+                "total_charge_amount": "805.00",
+                "payment_amount": "129.07",
+                "patient_responsibility": "55.31",
+                "claim_identification": "13",
+                "diagnosis_code": "ER16013609 0547399897"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "251",
+                "adjustment_amount": "50.00~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "140.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "8.32~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "5.54~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "233.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "251",
+                "adjustment_amount": "50.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "122.28~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "51.60~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "113.55~CAS"
+            }
+        ],
+        "file_name": "P87726D010745911U4003-SW15408908-161.41-20240923-UHC-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "60054~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00"
+            }
+        ],
+        "file_name": "P60054D838752500U1840-924276000289381-0.00-20241002-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "94.51",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "257.89~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "555.49~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5480-24269B100010241200-331.62-20240927-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029478",
+                "status_code": "1",
+                "total_charge_amount": "950.00",
+                "payment_amount": "597.92",
+                "patient_responsibility": "20.00",
+                "claim_identification": "13",
+                "diagnosis_code": "EDFDHB07M0000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "291.11~CAS"
+            }
+        ],
+        "file_name": "P60054D838752500U1835-824269000282843-597.92-20240930-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BLUE CROSS ACCOUNT",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029585",
+                "status_code": "1",
+                "total_charge_amount": "920.00",
+                "payment_amount": "0",
+                "patient_responsibility": "920.00",
+                "claim_identification": "HM",
+                "diagnosis_code": "24263BQ2501~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "230.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "40.00~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6471-Z242650109-0.00-20240924-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "FEP BASIC CLAIMS ACCOUNT-FACETS",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029534",
+                "status_code": "1",
+                "total_charge_amount": "945.00",
+                "payment_amount": "362.66",
+                "patient_responsibility": "50.53",
+                "claim_identification": "12",
+                "diagnosis_code": "244807781900"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "35.32~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "5.53~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "9.68~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "116.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "46.16~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "86.68~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5559-24257B100014002400-362.66-20240917-Blue_Shield_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED MEDICAL RESOURCES",
+            "id": "39026~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "169.16~REF"
+            }
+        ],
+        "file_name": "P39026D010745911U1554-CF94925086330114269433803-180.84-20241003-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "COMMUNITY HEALTH CENTER NETWORK",
+            "id": "CHCN~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL, MD INC.",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "152.43~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "150",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "191.48~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "200.76~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "77.38~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "61.48~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "38.76~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "69.38~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "302.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "128.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            }
+        ],
+        "file_name": "PCHCN1D010745911U1300-121000350055442-2211.51-20240904-COMMUNITY_HEALTH_CENTER_NETWORK-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029511",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "0",
+                "patient_responsibility": "643.95",
+                "claim_identification": "13",
+                "diagnosis_code": "E137FPXSL0000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.97~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "291.11~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "73.97~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "251.11~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "94.01~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "146.10~REF"
+            }
+        ],
+        "file_name": "P60054D838752500U1845-824262000354979-238.78-20240923-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029514",
+                "status_code": "1",
+                "total_charge_amount": "200.00",
+                "payment_amount": "111.73",
+                "patient_responsibility": "30.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024256DF0027~NM1"
+            },
+            {
+                "claim_number": "029564",
+                "status_code": "1",
+                "total_charge_amount": "575.00",
+                "payment_amount": "429.80",
+                "patient_responsibility": "10.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024260CO0493~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "120.70~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "85.95~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "5.70~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.96~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.95~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6484-3251992431-1123.06-20240923-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE OF ALL STATES",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029450",
+                "status_code": "1",
+                "total_charge_amount": "752.00",
+                "payment_amount": "0",
+                "patient_responsibility": "383.23",
+                "claim_identification": "13",
+                "diagnosis_code": "ER48910579 0083644613"
+            },
+            {
+                "claim_number": "029450",
+                "status_code": "1",
+                "total_charge_amount": "428.00",
+                "payment_amount": "0",
+                "patient_responsibility": "78.76",
+                "claim_identification": "13",
+                "diagnosis_code": "ER48910579 0083644615"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93304:TC",
+                "billed_amount": "0",
+                "paid_amount": "0",
+                "service_date": "HC:93304"
+            },
+            {
+                "procedure_code": "HC:93304:26",
+                "billed_amount": "300.00",
+                "paid_amount": "0",
+                "service_date": "HC:93304~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "153.11~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.08~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "169.16~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "271.20~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "10.56~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "45.76~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "95.00~CAS"
+            }
+        ],
+        "file_name": "P87726D010745911U3976-TZ95225645-0.00-20241003-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029488",
+                "status_code": "1",
+                "total_charge_amount": "710.00",
+                "payment_amount": "267.63",
+                "patient_responsibility": "30.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024249CF0623~NM1"
+            },
+            {
+                "claim_number": "028503",
+                "status_code": "1",
+                "total_charge_amount": "1140.00",
+                "payment_amount": "492.06",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024096BU6507~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "9.25~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "155.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "161.51~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "26.43~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.67~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "318.01~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "22.34~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-318.01~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-79.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-22.34~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6581-3251399773-389.36-20240916-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "241.49"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "57.52"
+            }
+        ],
+        "file_name": "P94036D010745911U5894-24249B10003448531296-0.00-20240905-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029604",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "180.53",
+                "patient_responsibility": "20.04",
+                "claim_identification": "12",
+                "diagnosis_code": "245012770200"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "16.36~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "128.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "302.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "3.68~CAS"
+            }
+        ],
+        "file_name": "P94036D010745911U5449-24271B100013818900-180.53-20241001-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HILL PHYSICIANS MEDICAL GROUP INC",
+            "id": "CHC~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "197",
+                "adjustment_amount": "100.00~REF"
+            }
+        ],
+        "file_name": "P10046D010745911U450-96003078-0.00-20240909-Hill_Physicians_Medical_Group-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "STATE OF CALIFORNIA - DEPARTMENT OF HEALTH CARE SERVICES",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "MAXWELL, ANDREW J MD INC",
+            "id": "010745911~REF"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "16",
+                "adjustment_amount": "350.00~LQ"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B13",
+                "adjustment_amount": "650.00~LQ"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "B13",
+                "adjustment_amount": "40.00~LQ"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            }
+        ],
+        "file_name": "P00148D010745911U1139-081889179-0.00-20240903-Medicaid_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "BLUE CROSS OF CALIFORNIA (CA)",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "027718",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "62.76",
+                "patient_responsibility": "287.39",
+                "claim_identification": "12",
+                "diagnosis_code": "2024003EG1236~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "226",
+                "adjustment_amount": "110.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-58.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "197",
+                "adjustment_amount": "-110.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "120.70"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "89.65~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "85.95~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "226",
+                "adjustment_amount": "-300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-245.96~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-85.95~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-79.32~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6747-3250830195-62.76-20240909-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+            "id": "807050000000000~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VLY PED CAR",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "162.17~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "94.71~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "76.80~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "32.17~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~REF"
+            }
+        ],
+        "file_name": "P62308D010745911U1458-240914090051181-760.89-20240918-CIGNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "390.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "22.21~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "4.21~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "390.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "101.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "35.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "182.53~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "50.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "85.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "100.00~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1313-000966227-1183.47-20240904-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029220",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "345.18",
+                "patient_responsibility": "94.62",
+                "claim_identification": "12",
+                "diagnosis_code": "2024206CL7933~NM1"
+            },
+            {
+                "claim_number": "029444",
+                "status_code": "1",
+                "total_charge_amount": "60.00",
+                "payment_amount": "31.10",
+                "patient_responsibility": "7.77",
+                "claim_identification": "12",
+                "diagnosis_code": "2024235DQ5073~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "75.97~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "163.87~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "108.88~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "-300.00~SVC"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "-400.00~SVC"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "-302.00~SVC"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "29",
+                "adjustment_amount": "-185.00~CLP"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "85.95~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "120.70~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "85.95~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-120.70~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-245.96~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-85.95~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-79.32~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "350.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "129",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "21.13~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6799-3250256398-1229.10-20240903-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CA BS",
+            "id": "94036~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PI",
+                "reason_code": "18",
+                "adjustment_amount": "350.00~LQ"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "18",
+                "adjustment_amount": "300.00~LQ"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "18",
+                "adjustment_amount": "302.00~LQ"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "18",
+                "adjustment_amount": "128.00~LQ"
+            },
+            {
+                "group_code": "PI",
+                "reason_code": "18",
+                "adjustment_amount": "100.00~LQ"
+            }
+        ],
+        "file_name": "P94036D010745911U5462-24275B1000195764476-0.00-20241001-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "GREATWESTHEALTHCARE-CIGNA",
+            "id": "80705~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "300.00~LQ"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "650.00~LQ"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "252",
+                "adjustment_amount": "100.00~LQ"
+            }
+        ],
+        "file_name": "P62308D200003125278U662-610051147875-0.00-20240909-Cigna-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029369",
+                "status_code": "2",
+                "total_charge_amount": "1080.00",
+                "payment_amount": "0",
+                "patient_responsibility": "700.88",
+                "claim_identification": "12",
+                "diagnosis_code": "244578745100"
+            },
+            {
+                "claim_number": "029407",
+                "status_code": "1",
+                "total_charge_amount": "1100.00",
+                "payment_amount": "448.17",
+                "patient_responsibility": "40.00",
+                "claim_identification": "12",
+                "diagnosis_code": "244360336400"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "31",
+                "adjustment_amount": "350.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "101.73~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "31",
+                "adjustment_amount": "300.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "179.30~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "31",
+                "adjustment_amount": "302.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "56.04~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "31",
+                "adjustment_amount": "128.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "42.05~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "40.00~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "362.40~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "63.11~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5725-24249B100019608000-448.17-20240909-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "610442~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "96",
+                "adjustment_amount": "650.00~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1522-20240911223347-0.00-20240911-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED HEALTHCARE INSURANCE COMPANY",
+            "id": "87726~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029561",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "480.36",
+                "patient_responsibility": "53.37",
+                "claim_identification": "13",
+                "diagnosis_code": "ER12578854 0150868141"
+            }
+        ],
+        "services": [
+            {
+                "procedure_code": "HC:93306:TC",
+                "billed_amount": "0",
+                "paid_amount": "149.69",
+                "service_date": "HC:93306"
+            },
+            {
+                "procedure_code": "HC:93005:59",
+                "billed_amount": "100.00",
+                "paid_amount": "7.13",
+                "service_date": "HC:93000:59~DTM"
+            },
+            {
+                "procedure_code": "HC:93010:59",
+                "billed_amount": "0",
+                "paid_amount": "9.50",
+                "service_date": "HC:93000:59"
+            },
+            {
+                "procedure_code": "HC:93306:26",
+                "billed_amount": "650.00",
+                "paid_amount": "82.38",
+                "service_date": "HC:93306~DTM"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "16.63~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "0.79~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "25.74~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "1.06~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "9.15~CAS"
+            }
+        ],
+        "file_name": "P87726D010745911U3990-TZ94490708-480.36-20240926-United_HealthCare_of_all_states-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029446",
+                "status_code": "1",
+                "total_charge_amount": "200.00",
+                "payment_amount": "126.73",
+                "patient_responsibility": "15.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024241BR7171~NM1"
+            },
+            {
+                "claim_number": "029422",
+                "status_code": "1",
+                "total_charge_amount": "200.00",
+                "payment_amount": "121.73",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024234DC5349~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "114.25~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "155.19~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "161.51~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "126.43~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "60.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "120.67~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6655-3250830196-550.12-20240909-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "300.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "650.00~AMT"
+            }
+        ],
+        "file_name": "P95327D010745911U1265-20240918231302-0.00-20240918-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ANTHEM BC LIFE & HEALTH INS CO",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029545",
+                "status_code": "1",
+                "total_charge_amount": "200.00",
+                "payment_amount": "121.73",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "2024257CW9297~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "5.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "318.01~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "9.25~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "155.19~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "161.51~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "26.43~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "40.67~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-58.27~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6462-3252580967-1279.52-20240930-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028689",
+                "status_code": "1",
+                "total_charge_amount": "575.00",
+                "payment_amount": "25.37",
+                "patient_responsibility": "460.92",
+                "claim_identification": "12",
+                "diagnosis_code": "244654324700"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "163.68~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "185.00~REF"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "55.94~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "44.78~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "2",
+                "adjustment_amount": "10.87"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "3.11~REF"
+            }
+        ],
+        "file_name": "P94036D010745911U5677-24253B100015917000-25.37-20240911-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+            "id": "807050000000000~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VLY PED CAR",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029644",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "777.53",
+                "patient_responsibility": "35.00",
+                "claim_identification": "13",
+                "diagnosis_code": "8672427095686"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "31.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "153.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~REF"
+            }
+        ],
+        "file_name": "P62308D010745911U1431-240928090052799-777.53-20241001-CIGNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "350.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "300.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "302.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "128.00~AMT"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "250.00~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1344-20240904225656-0.00-20240904-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "BLUE CROSS OF CALIFORNIA (CA)",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "58.27~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6502-3251992430-141.73-20240923-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "AETNA",
+            "id": "042064683~N3"
+        },
+        "payee": {
+            "name": "ANDREW  MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029348",
+                "status_code": "1",
+                "total_charge_amount": "750.00",
+                "payment_amount": "352.52",
+                "patient_responsibility": "20.00",
+                "claim_identification": "13",
+                "diagnosis_code": "E337D3QCN0000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "166.59~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "136.92~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "59",
+                "adjustment_amount": "73.97~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "140.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "180.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "175.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "100.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "150.00"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "193",
+                "adjustment_amount": "275.00"
+            }
+        ],
+        "file_name": "P60054D838752500U1885-824241000539786-352.52-20240903-AETNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "COMMUNITY HEALTH CENTER NETWORK",
+            "id": "CHCN~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL, MD INC.",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "B11",
+                "adjustment_amount": "260.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "61.48~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "38.76~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "69.38~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            }
+        ],
+        "file_name": "PCHCN1D010745911U1260-121000350056034-966.62-20240925-COMMUNITY_HEALTH_CENTER_NETWORK-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "MEDICAID OF CALIFORNIA",
+            "id": "00148~N3"
+        },
+        "payee": {
+            "name": "MAXWELL, ANDREW J MD INC",
+            "id": "010745911~REF"
+        },
+        "claims": [],
+        "services": [
+            {
+                "procedure_code": "HC:93306",
+                "billed_amount": "650.00",
+                "paid_amount": "237.36",
+                "service_date": "HC:93306~CAS"
+            },
+            {
+                "procedure_code": "HC:93306",
+                "billed_amount": "650.00",
+                "paid_amount": "237.36",
+                "service_date": "HC:93306~CAS"
+            },
+            {
+                "procedure_code": "HC:93304",
+                "billed_amount": "170.00",
+                "paid_amount": "115.45",
+                "service_date": "HC:93304~CAS"
+            },
+            {
+                "procedure_code": "HC:93325",
+                "billed_amount": "140.00",
+                "paid_amount": "107.71",
+                "service_date": "HC:93325~CAS"
+            },
+            {
+                "procedure_code": "HC:93321",
+                "billed_amount": "120.00",
+                "paid_amount": "53.86",
+                "service_date": "HC:93321~CAS"
+            },
+            {
+                "procedure_code": "HC:94200",
+                "billed_amount": "50.00",
+                "paid_amount": "22.68",
+                "service_date": "HC:94200~CAS"
+            },
+            {
+                "procedure_code": "HC:94375",
+                "billed_amount": "85.00",
+                "paid_amount": "49.79",
+                "service_date": "HC:94375~CAS"
+            },
+            {
+                "procedure_code": "HC:94680",
+                "billed_amount": "100.00",
+                "paid_amount": "56.71",
+                "service_date": "HC:94680~CAS"
+            }
+        ],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "136.24~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "24.22~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "27.87~LX"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "32.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "412.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "11.30~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "32.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "412.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "23.53~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "54.55~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "32.29~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "119",
+                "adjustment_amount": "66.14~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "21.74"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "27.32~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "35.21~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "23",
+                "adjustment_amount": "43.29~REF"
+            }
+        ],
+        "file_name": "P00148D010745911U1094-031369423-1830.97-20241003-Medicaid_of_California-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+            "id": "807050000000000~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VLY PED CAR",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029636",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "762.53",
+                "patient_responsibility": "50.00",
+                "claim_identification": "13",
+                "diagnosis_code": "8192426891739"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "31.19~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "153.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "53.26~REF"
+            }
+        ],
+        "file_name": "P62308D010745911U1436-240926090053075-762.53-20240930-CIGNA-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITEDHEALTHCARE",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "140.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "275.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "175.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "150.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "180.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "50.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "137.50~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "82.50~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "55.00~REF"
+            },
+            {
+                "group_code": "OA",
+                "reason_code": "18",
+                "adjustment_amount": "50.00~REF"
+            }
+        ],
+        "file_name": "P39026D010745911U1599-UH8820000110631101581312-0.00-20240926-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "COMMUNITY HEALTH CENTER NETWORK",
+            "id": "CHCN1~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL, MD INC.",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "35.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "275.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "175.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "50.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "85.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "22",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "92.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "18",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "124.40~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "144.28~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "159.79~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "128.68~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "69.81~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "126.70~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "275.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "61.48~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "38.76~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "69.38~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "8.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "175.64~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "192.49~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "338.31~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "68.02~REF"
+            }
+        ],
+        "file_name": "PCHCN1D010745911U1255-121000350056212-6384.70-20241002-COMMUNITY_HEALTH_CENTER_NETWORK-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "BLUE CROSS OF CALIFORNIA (CA)",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029486",
+                "status_code": "1",
+                "total_charge_amount": "920.00",
+                "payment_amount": "194.71",
+                "patient_responsibility": "381.99",
+                "claim_identification": "12",
+                "diagnosis_code": "2024249CK3931~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "5.97~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "318.01~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "19.32~REF"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6457-3252580966-194.71-20240930-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "HEALTH PLAN OF SAN MATEO",
+            "id": "HPSM1~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "96",
+                "adjustment_amount": "650.00~AMT"
+            }
+        ],
+        "file_name": "PHPSM1D010745911U1482-20241002223338-0.00-20241002-Health_Plan_of_San_Mateo-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UMR SUTTERSELECT",
+            "id": "UMR01~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029445",
+                "status_code": "1",
+                "total_charge_amount": "1090.00",
+                "payment_amount": "528.58",
+                "patient_responsibility": "20.00",
+                "claim_identification": "12",
+                "diagnosis_code": "24240136163"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.60~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "25.15~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "89.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "558.47~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "256.18~CAS"
+            }
+        ],
+        "file_name": "P39026D010745911U1713-C101430143558454243017714-528.58-20240909-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "BLUE CROSS OF CALIFORNIA (CA)",
+            "id": "47198~N3"
+        },
+        "payee": {
+            "name": "ANDREW J MAXWELL MD INC",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029480",
+                "status_code": "1",
+                "total_charge_amount": "1180.00",
+                "payment_amount": "182.36",
+                "patient_responsibility": "78.14",
+                "claim_identification": "12",
+                "diagnosis_code": "2024250BS4825~NM1"
+            },
+            {
+                "claim_number": "029086",
+                "status_code": "1",
+                "total_charge_amount": "1100.00",
+                "payment_amount": "140.34",
+                "patient_responsibility": "22.07",
+                "claim_identification": "12",
+                "diagnosis_code": "2024190BL5963~NM1"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "197",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "245.96~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "85.95~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "226",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "79.32~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-208.27~CAS"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "197",
+                "adjustment_amount": "-650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "-79.32~CAS"
+            }
+        ],
+        "file_name": "PANTHMD010745911U6524-3251399772-182.36-20240916-Anthem-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CA BS",
+            "id": "94036~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "029668",
+                "status_code": "1",
+                "total_charge_amount": "1050.00",
+                "payment_amount": "0",
+                "patient_responsibility": "637.88",
+                "claim_identification": "12",
+                "diagnosis_code": "245228101000"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "241.49~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "359.50~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "1",
+                "adjustment_amount": "36.89~CAS"
+            }
+        ],
+        "file_name": "P94036D010745911U5435-24276B10000010021470-0.00-20241003-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "ALAMEDA ALLIANCE FOR HEALTH",
+            "id": "943216947~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "96",
+                "adjustment_amount": "200.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "96",
+                "adjustment_amount": "650.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "96",
+                "adjustment_amount": "40.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "250.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "170.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "140.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "120.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "24",
+                "adjustment_amount": "40.00~REF"
+            }
+        ],
+        "file_name": "P95327D010745911U1287-20240911224357-0.00-20240911-Alameda_Alliance_for_Health-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "CALIFORNIA PHYSICIANS SERVICE DBA BLUE SHIELD CA",
+            "id": "940360524~N3"
+        },
+        "payee": {
+            "name": "ANDREW J. MAXWELL",
+            "id": "010745911~N3"
+        },
+        "claims": [
+            {
+                "claim_number": "028873",
+                "status_code": "1",
+                "total_charge_amount": "350.00",
+                "payment_amount": "113.68",
+                "patient_responsibility": "50.00",
+                "claim_identification": "12",
+                "diagnosis_code": "242809243901"
+            }
+        ],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "-50.00~CAS"
+            },
+            {
+                "group_code": "PR",
+                "reason_code": "3",
+                "adjustment_amount": "50.00~CAS"
+            }
+        ],
+        "file_name": "P94036D010745911U5633-24255B100005699400-11.61-20240913-CA_BS-NPINotAllowed-010745911.txt"
+    },
+    {
+        "payer": {
+            "name": "UNITED MEDICAL RESOURCES",
+            "id": "39026~N3"
+        },
+        "payee": {
+            "name": "HEART OF THE VALLEY PEDIATRIC CARDI",
+            "id": "010745911~N3"
+        },
+        "claims": [],
+        "services": [],
+        "adjustments": [
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "169.16~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "300.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "97",
+                "adjustment_amount": "100.00~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "18.33~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "39.44~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "42.08~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "27.87~REF"
+            },
+            {
+                "group_code": "CO",
+                "reason_code": "45",
+                "adjustment_amount": "149.37~REF"
+            }
+        ],
+        "file_name": "P39026D010745911U1559-VP2599769808-353.75-20241002-United_Medical_Resources-NPINotAllowed-010745911.txt"
+    }
+]

@@ -1,0 +1,80 @@
+[   
+    
+    {
+        "code": "I10",
+        "description": "Essential (primary) hypertension",
+        "short_summary": "Larry has essential hypertension, a risk factor for his heart failure.",
+        "long_summary": "Larry Lu has been diagnosed with essential hypertension for the past 10 years. His blood pressure has been difficult to control, often reading above 140/90 mmHg despite medication. This chronic hypertension has likely contributed to the development of his heart failure by increasing the workload on his heart over time.",
+        "quotes": [
+            "Patient's blood pressure reading today is 152/94 mmHg, indicating suboptimal control.",
+            "We will adjust the antihypertensive medication regimen to better manage blood pressure and reduce cardiac strain."
+        ],
+        "primary": false
+    },
+    {
+        "code": "J4A.9",
+        "description": "Heart failure, unspecified",
+        "short_summary": "Larry Lu has been diagnosed with heart failure, showing typical symptoms and confirmed by echocardiogram.",
+        "long_summary": "Larry Lu, a 62-year-old male, has been diagnosed with heart failure. He presented with progressive shortness of breath, especially during physical activity, fatigue, and swelling in his ankles and feet. His medical history includes hypertension and a family history of cardiovascular disease. An echocardiogram revealed a reduced ejection fraction of 35%, confirming the diagnosis of heart failure with reduced ejection fraction (HFrEF). The patient has been started on appropriate medications and advised on lifestyle modifications.",
+        "quotes": [
+            "Patient reports increasing shortness of breath over the past few months, especially when climbing stairs.",
+            "Echocardiogram shows an ejection fraction of 35%, consistent with heart failure with reduced ejection fraction."
+        ],
+        "primary": true
+    },
+    {
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications",
+        "short_summary": "Larry has Type 2 diabetes, currently without complications.",
+        "long_summary": "Larry Lu was diagnosed with Type 2 diabetes mellitus 3 years ago. His most recent HbA1c was 7.2%, indicating fair glycemic control. He is managing his diabetes with oral medications and diet. While he currently doesn't show signs of diabetic complications, his diabetes increases his risk for cardiovascular events and may complicate his heart failure management.",
+        "quotes": [
+            "Patient's fasting blood glucose today was 142 mg/dL, slightly above target range.",
+            "We discussed the importance of strict glycemic control in the context of his heart failure."
+        ],
+        "primary": false
+    },
+    {
+        "code": "E78.5",
+        "description": "Hyperlipidemia, unspecified",
+        "short_summary": "Larry has hyperlipidemia, increasing his risk for cardiovascular events.",
+        "long_summary": "Larry Lu's lipid panel shows elevated levels of total cholesterol and LDL cholesterol. This hyperlipidemia, in combination with his other conditions, significantly increases his risk for cardiovascular events. He has been advised on dietary changes and may need to start lipid-lowering medication if lifestyle modifications are insufficient.",
+        "quotes": [
+            "Patient's LDL cholesterol is 145 mg/dL, which is above the recommended target for his risk profile.",
+            "We discussed the importance of diet and possibly starting a statin to manage his hyperlipidemia."
+        ],
+        "primary": false
+    },
+    {
+        "code": "J45.909",
+        "description": "Unspecified asthma, uncomplicated",
+        "short_summary": "Larry has mild asthma, potentially complicating his heart failure symptoms.",
+        "long_summary": "Larry Lu has a history of mild asthma since childhood. While generally well-controlled, his asthma may occasionally exacerbate his shortness of breath, particularly in conjunction with his heart failure. He uses an albuterol inhaler as needed for symptom relief. The management of his asthma needs to be carefully balanced with his heart failure treatment.",
+        "quotes": [
+            "Patient reports occasional use of albuterol inhaler, about 1-2 times per week.",
+            "It's important to distinguish between asthma exacerbations and worsening heart failure symptoms."
+        ],
+        "primary": false
+        }, 
+    {
+        "code": "J45.909",
+        "description": "Unspecified asthma, uncomplicated",
+        "short_summary": "Larry has mild asthma, potentially complicating his heart failure symptoms.",
+        "long_summary": "Larry Lu has a history of mild asthma since childhood. While generally well-controlled, his asthma may occasionally exacerbate his shortness of breath, particularly in conjunction with his heart failure. He uses an albuterol inhaler as needed for symptom relief. The management of his asthma needs to be carefully balanced with his heart failure treatment.",
+        "quotes": [
+            "Patient reports occasional use of albuterol inhaler, about 1-2 times per week.",
+            "It's important to distinguish between asthma exacerbations and worsening heart failure symptoms."
+        ],
+        "primary": false
+        }, 
+    {
+        "code": "J45.909",
+        "description": "Unspecified asthma, uncomplicated",
+        "short_summary": "Larry has mild asthma, potentially complicating his heart failure symptoms.",
+        "long_summary": "Larry Lu has a history of mild asthma since childhood. While generally well-controlled, his asthma may occasionally exacerbate his shortness of breath, particularly in conjunction with his heart failure. He uses an albuterol inhaler as needed for symptom relief. The management of his asthma needs to be carefully balanced with his heart failure treatment.",
+        "quotes": [
+            "Patient reports occasional use of albuterol inhaler, about 1-2 times per week.",
+            "It's important to distinguish between asthma exacerbations and worsening heart failure symptoms."
+        ],
+        "primary": false
+        }
+]

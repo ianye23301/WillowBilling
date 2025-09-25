@@ -1,0 +1,2714 @@
+{
+    "20220606-MADELINE  JIN": {
+        "service_date": 20220606,
+        "patient_name": "MADELINE  JIN",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "99215",
+                []
+            ]
+        ],
+        "paid_amount": 235.22
+    },
+    "20230607-DAMIAN  YANNACONE": {
+        "service_date": 20230607,
+        "patient_name": "DAMIAN  YANNACONE",
+        "cpt_modifiers": [
+            [
+                "97803",
+                []
+            ]
+        ],
+        "paid_amount": 103.88
+    },
+    "20240307-ARSH  GILL": {
+        "service_date": 20240307,
+        "patient_name": "ARSH  GILL",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 813.6500000000001
+    },
+    "20211229-RYAN J HIGGS": {
+        "service_date": 20211229,
+        "patient_name": "RYAN J HIGGS",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ]
+        ],
+        "paid_amount": 394.57
+    },
+    "20240315-ASHA  BOYAPATI": {
+        "service_date": 20240315,
+        "patient_name": "ASHA  BOYAPATI",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 576.7
+    },
+    "20220531-MICHELLE  WONG": {
+        "service_date": 20220531,
+        "patient_name": "MICHELLE  WONG",
+        "cpt_modifiers": [
+            [
+                "93010",
+                []
+            ],
+            [
+                "93010",
+                []
+            ]
+        ],
+        "paid_amount": 18.36
+    },
+    "20240513-JYOTSNA  JHA": {
+        "service_date": 20240513,
+        "patient_name": "JYOTSNA  JHA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 439.8
+    },
+    "20220217-MARCO  BIANCO": {
+        "service_date": 20220217,
+        "patient_name": "MARCO  BIANCO",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93268",
+                []
+            ],
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220107-KADENCE  RILEY": {
+        "service_date": 20220107,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 259.7
+    },
+    "20220315-DANIEL J CARINO": {
+        "service_date": 20220315,
+        "patient_name": "DANIEL J CARINO",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ]
+        ],
+        "paid_amount": 14.99
+    },
+    "20230123-NIRVAAN  TEKCHANDANI": {
+        "service_date": 20230123,
+        "patient_name": "NIRVAAN  TEKCHANDANI",
+        "cpt_modifiers": [
+            [
+                "99214",
+                []
+            ]
+        ],
+        "paid_amount": 74.17
+    },
+    "20231030-DEEN  SAAD": {
+        "service_date": 20231030,
+        "patient_name": "DEEN  SAAD",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 164.97
+    },
+    "20210730-ISABELLA  LOPEZ": {
+        "service_date": 20210730,
+        "patient_name": "ISABELLA  LOPEZ",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "99215",
+                []
+            ]
+        ],
+        "paid_amount": 317.31
+    },
+    "20220822-SEBASTIAN  BARRIENTOS": {
+        "service_date": 20220822,
+        "patient_name": "SEBASTIAN  BARRIENTOS",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 398.98
+    },
+    "20220308-ARIADNE  VENUS": {
+        "service_date": 20220308,
+        "patient_name": "ARIADNE  VENUS",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 689.57
+    },
+    "20220308-HUDSON  CAMARA": {
+        "service_date": 20220308,
+        "patient_name": "HUDSON  CAMARA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "99214",
+                []
+            ]
+        ],
+        "paid_amount": 157.61
+    },
+    "20220308-MIRIAM  NALLEY": {
+        "service_date": 20220308,
+        "patient_name": "MIRIAM  NALLEY",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "76825",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "76827",
+                []
+            ]
+        ],
+        "paid_amount": 550.06
+    },
+    "20211025-BRIAN R PETERSON": {
+        "service_date": 20211025,
+        "patient_name": "BRIAN R PETERSON",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 758.35
+    },
+    "20220412-KADENCE  RILEY": {
+        "service_date": 20220412,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "93306",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 480.01
+    },
+    "20240517-COLE  POMBO": {
+        "service_date": 20240517,
+        "patient_name": "COLE  POMBO",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 276.8
+    },
+    "20221003-MARC  ANZO": {
+        "service_date": 20221003,
+        "patient_name": "MARC  ANZO",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 272.8
+    },
+    "20221020-KADENCE  RILEY": {
+        "service_date": 20221020,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 320.01
+    },
+    "20220215-DAMIAN  YANNACONE": {
+        "service_date": 20220215,
+        "patient_name": "DAMIAN  YANNACONE",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "97803",
+                []
+            ]
+        ],
+        "paid_amount": 238.48000000000002
+    },
+    "20210628-BROOKE  FRECCERI": {
+        "service_date": 20210628,
+        "patient_name": "BROOKE  FRECCERI",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "G2212",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "G2212",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220217-DAMIAN  YANNACONE": {
+        "service_date": 20220217,
+        "patient_name": "DAMIAN  YANNACONE",
+        "cpt_modifiers": [
+            [
+                "97802",
+                []
+            ]
+        ],
+        "paid_amount": 126.9
+    },
+    "20220113-BRAYDEN  RODRIGUE": {
+        "service_date": 20220113,
+        "patient_name": "BRAYDEN  RODRIGUE",
+        "cpt_modifiers": [
+            [
+                "99417",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ]
+        ],
+        "paid_amount": 313.91
+    },
+    "20230802-LEAH  LEHNER": {
+        "service_date": 20230802,
+        "patient_name": "LEAH  LEHNER",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 288.17
+    },
+    "20221004-DEEGAN  CATHEY": {
+        "service_date": 20221004,
+        "patient_name": "DEEGAN  CATHEY",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93321",
+                []
+            ]
+        ],
+        "paid_amount": 396.91
+    },
+    "20220207-NEO  SILVERLINE": {
+        "service_date": 20220207,
+        "patient_name": "NEO  SILVERLINE",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 7.56
+    },
+    "20220207-CASEY  WHEELER": {
+        "service_date": 20220207,
+        "patient_name": "CASEY  WHEELER",
+        "cpt_modifiers": [
+            [
+                "99204",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220121-KATARINA L CAMPISI": {
+        "service_date": 20220121,
+        "patient_name": "KATARINA L CAMPISI",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 401.2
+    },
+    "20211122-PAIGE M BENNETT": {
+        "service_date": 20211122,
+        "patient_name": "PAIGE M BENNETT",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 405.19
+    },
+    "20210819-JIANING  YANG": {
+        "service_date": 20210819,
+        "patient_name": "JIANING  YANG",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 330.87
+    },
+    "20231227-ARYA G KEMP": {
+        "service_date": 20231227,
+        "patient_name": "ARYA G KEMP",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 494.4
+    },
+    "20211222-JOSIAH R MCDONALD": {
+        "service_date": 20211222,
+        "patient_name": "JOSIAH R MCDONALD",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "90378",
+                []
+            ],
+            [
+                "96372",
+                []
+            ]
+        ],
+        "paid_amount": 460.33
+    },
+    "20211228-KADENCE  RILEY": {
+        "service_date": 20211228,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "93268",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 567.61
+    },
+    "20220110-COLIN R TREWITT": {
+        "service_date": 20220110,
+        "patient_name": "COLIN R TREWITT",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ]
+        ],
+        "paid_amount": 655.02
+    },
+    "20210625-VANESSA A GARCIA WRIGHT": {
+        "service_date": 20210625,
+        "patient_name": "VANESSA A GARCIA WRIGHT",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                []
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 883.89
+    },
+    "20240716-ROOHI  NANGIA": {
+        "service_date": 20240716,
+        "patient_name": "ROOHI  NANGIA",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 556.02
+    },
+    "20230620-WILLIAM  URBAN": {
+        "service_date": 20230620,
+        "patient_name": "WILLIAM  URBAN",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 594.36
+    },
+    "20240408-KAITLYN  LANGENDORFF": {
+        "service_date": 20240408,
+        "patient_name": "KAITLYN  LANGENDORFF",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 594.36
+    },
+    "20221017-KADENCE  RILEY": {
+        "service_date": 20221017,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93242",
+                []
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 329.18
+    },
+    "20231117-MATTHEW  JIN": {
+        "service_date": 20231117,
+        "patient_name": "MATTHEW  JIN",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 301.66
+    },
+    "20240404-PAIGE  THORGRIMSSON": {
+        "service_date": 20240404,
+        "patient_name": "PAIGE  THORGRIMSSON",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20230320-STEVIE  COLLINGS": {
+        "service_date": 20230320,
+        "patient_name": "STEVIE  COLLINGS",
+        "cpt_modifiers": [
+            [
+                "99205",
+                []
+            ]
+        ],
+        "paid_amount": 217.5
+    },
+    "20221028-BOYSHERYL  NAPIGKIT": {
+        "service_date": 20221028,
+        "patient_name": "BOYSHERYL  NAPIGKIT",
+        "cpt_modifiers": [
+            [
+                "99223",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 527.35
+    },
+    "20240329-ZAVIYAR  KORAISHY": {
+        "service_date": 20240329,
+        "patient_name": "ZAVIYAR  KORAISHY",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 522.1
+    },
+    "20221118-COLBY  WALL": {
+        "service_date": 20221118,
+        "patient_name": "COLBY  WALL",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 298.03
+    },
+    "20240304-STEVEN  CLAIRE": {
+        "service_date": 20240304,
+        "patient_name": "STEVEN  CLAIRE",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 77.43
+    },
+    "20230418-MEREDITH  HALE": {
+        "service_date": 20230418,
+        "patient_name": "MEREDITH  HALE",
+        "cpt_modifiers": [
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 317.4
+    },
+    "20240305-TONY  EPPS": {
+        "service_date": 20240305,
+        "patient_name": "TONY  EPPS",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 26.94
+    },
+    "20230711-WILLIAM  URBAN": {
+        "service_date": 20230711,
+        "patient_name": "WILLIAM  URBAN",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93248",
+                []
+            ]
+        ],
+        "paid_amount": 180.6
+    },
+    "20240215-MATTHEW A CACHO": {
+        "service_date": 20240215,
+        "patient_name": "MATTHEW A CACHO",
+        "cpt_modifiers": [
+            [
+                "93304",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93325",
+                []
+            ]
+        ],
+        "paid_amount": 227.39
+    },
+    "20231023-EVAN  RAMIREZ": {
+        "service_date": 20231023,
+        "patient_name": "EVAN  RAMIREZ",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 177.07
+    },
+    "20231222-JOSIAH  GALLEGOS": {
+        "service_date": 20231222,
+        "patient_name": "JOSIAH  GALLEGOS",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93000",
+                []
+            ]
+        ],
+        "paid_amount": 409.8
+    },
+    "20231212-LUCYLE  TUPPER": {
+        "service_date": 20231212,
+        "patient_name": "LUCYLE  TUPPER",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 120.56
+    },
+    "20240416-NELSON  RAMOS": {
+        "service_date": 20240416,
+        "patient_name": "NELSON  RAMOS",
+        "cpt_modifiers": [
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 324.39
+    },
+    "20231003-EVAN  RAMIREZ": {
+        "service_date": 20231003,
+        "patient_name": "EVAN  RAMIREZ",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 612.04
+    },
+    "20231113-MAXIM  MOSTOVOY": {
+        "service_date": 20231113,
+        "patient_name": "MAXIM  MOSTOVOY",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 388.01
+    },
+    "20231101-KAYLA  DAVIS": {
+        "service_date": 20231101,
+        "patient_name": "KAYLA  DAVIS",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93308",
+                []
+            ]
+        ],
+        "paid_amount": 257.45
+    },
+    "20230821-EMILY  MARSHALL": {
+        "service_date": 20230821,
+        "patient_name": "EMILY  MARSHALL",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 148.75
+    },
+    "20230412-KATARINA L CAMPISI": {
+        "service_date": 20230412,
+        "patient_name": "KATARINA L CAMPISI",
+        "cpt_modifiers": [
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220426-KERRIGAN  BENDELE": {
+        "service_date": 20220426,
+        "patient_name": "KERRIGAN  BENDELE",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 367.95
+    },
+    "20230630-MATTHEW  DE LIRA PEREZ": {
+        "service_date": 20230630,
+        "patient_name": "MATTHEW  DE LIRA PEREZ",
+        "cpt_modifiers": [
+            [
+                "99489",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 307.45
+    },
+    "20230627-JULIAN  CEJA": {
+        "service_date": 20230627,
+        "patient_name": "JULIAN  CEJA",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20230501-CODY  SOLOMON": {
+        "service_date": 20230501,
+        "patient_name": "CODY  SOLOMON",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20230410-ADIN  MILLIGAN": {
+        "service_date": 20230410,
+        "patient_name": "ADIN  MILLIGAN",
+        "cpt_modifiers": [
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20230523-MEAGAN  KING": {
+        "service_date": 20230523,
+        "patient_name": "MEAGAN  KING",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 367.64
+    },
+    "20230303-SAVANNAH V CORDERO": {
+        "service_date": 20230303,
+        "patient_name": "SAVANNAH V CORDERO",
+        "cpt_modifiers": [
+            [
+                "99213",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 276.35
+    },
+    "20230414-DIYA  MITRAGOTRI": {
+        "service_date": 20230414,
+        "patient_name": "DIYA  MITRAGOTRI",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 433.34
+    },
+    "20230207-JULIAN A CEJA": {
+        "service_date": 20230207,
+        "patient_name": "JULIAN A CEJA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 20.08
+    },
+    "20230206-MARC  ANZO": {
+        "service_date": 20230206,
+        "patient_name": "MARC  ANZO",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "93351",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 388.88
+    },
+    "20230323-OLIVIA  MCCASLIN": {
+        "service_date": 20230323,
+        "patient_name": "OLIVIA  MCCASLIN",
+        "cpt_modifiers": [
+            [
+                "93248",
+                []
+            ]
+        ],
+        "paid_amount": 33.97
+    },
+    "20220805-KATARINA L CAMPISI": {
+        "service_date": 20220805,
+        "patient_name": "KATARINA L CAMPISI",
+        "cpt_modifiers": [
+            [
+                "93268",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20230201-KATARINA L CAMPISI": {
+        "service_date": 20230201,
+        "patient_name": "KATARINA L CAMPISI",
+        "cpt_modifiers": [
+            [
+                "93306",
+                []
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 305.52
+    },
+    "20230102-NORA  CALDWELL": {
+        "service_date": 20230102,
+        "patient_name": "NORA  CALDWELL",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220818-MARCO  BIANCO": {
+        "service_date": 20220818,
+        "patient_name": "MARCO  BIANCO",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93308",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93268",
+                []
+            ]
+        ],
+        "paid_amount": 567.83
+    },
+    "20230109-KAYDEN  SMITH": {
+        "service_date": 20230109,
+        "patient_name": "KAYDEN  SMITH",
+        "cpt_modifiers": [
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "93351",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 39.23
+    },
+    "20230117-NIRVAAN  TEKCHANDANI": {
+        "service_date": 20230117,
+        "patient_name": "NIRVAAN  TEKCHANDANI",
+        "cpt_modifiers": [
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "93351",
+                []
+            ],
+            [
+                "94680",
+                []
+            ]
+        ],
+        "paid_amount": 102.5
+    },
+    "20230102-PAIGE  BENNETT": {
+        "service_date": 20230102,
+        "patient_name": "PAIGE  BENNETT",
+        "cpt_modifiers": [
+            [
+                "94200",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "93351",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20210205-ADVAITH  COMMURI": {
+        "service_date": 20210205,
+        "patient_name": "ADVAITH  COMMURI",
+        "cpt_modifiers": [
+            [
+                "99223",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 322.32
+    },
+    "20220614-ZOHA  ADEEL": {
+        "service_date": 20220614,
+        "patient_name": "ZOHA  ADEEL",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 308.36
+    },
+    "20221108-KADENCE  RILEY": {
+        "service_date": 20221108,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "93242",
+                []
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 311.15
+    },
+    "20221017-LUCY  LENDALL": {
+        "service_date": 20221017,
+        "patient_name": "LUCY  LENDALL",
+        "cpt_modifiers": [
+            [
+                "99214",
+                []
+            ],
+            [
+                "99417",
+                []
+            ]
+        ],
+        "paid_amount": 83.34
+    },
+    "20221003-MELIA  MAMOULELIS": {
+        "service_date": 20221003,
+        "patient_name": "MELIA  MAMOULELIS",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ],
+            [
+                "93248",
+                []
+            ]
+        ],
+        "paid_amount": 615.0
+    },
+    "20220613-DANIEL  LINAREZ": {
+        "service_date": 20220613,
+        "patient_name": "DANIEL  LINAREZ",
+        "cpt_modifiers": [
+            [
+                "99417",
+                []
+            ],
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 527.29
+    },
+    "20220928-TONY  EPPS": {
+        "service_date": 20220928,
+        "patient_name": "TONY  EPPS",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93242",
+                []
+            ],
+            [
+                "93244",
+                []
+            ]
+        ],
+        "paid_amount": 552.17
+    },
+    "20220920-JASON  SHRESTHA": {
+        "service_date": 20220920,
+        "patient_name": "JASON  SHRESTHA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93241",
+                []
+            ]
+        ],
+        "paid_amount": 102.61
+    },
+    "20220930-RUPSHA  BISWAS": {
+        "service_date": 20220930,
+        "patient_name": "RUPSHA  BISWAS",
+        "cpt_modifiers": [
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 240.06
+    },
+    "20220919-AMY  DELANDA": {
+        "service_date": 20220919,
+        "patient_name": "AMY  DELANDA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99491",
+                []
+            ],
+            [
+                "99437",
+                []
+            ]
+        ],
+        "paid_amount": 87.61
+    },
+    "20220908-GIOVANNI  HERNANDEZ": {
+        "service_date": 20220908,
+        "patient_name": "GIOVANNI  HERNANDEZ",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "97802",
+                []
+            ]
+        ],
+        "paid_amount": 347.94
+    },
+    "20220712-NAVYA  CHAWLA": {
+        "service_date": 20220712,
+        "patient_name": "NAVYA  CHAWLA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "99417",
+                []
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 384.09
+    },
+    "20220822-DANIEL  BEHRMANN": {
+        "service_date": 20220822,
+        "patient_name": "DANIEL  BEHRMANN",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "99215",
+                []
+            ]
+        ],
+        "paid_amount": 278.14
+    },
+    "20220822-ZION  MITCHELL": {
+        "service_date": 20220822,
+        "patient_name": "ZION  MITCHELL",
+        "cpt_modifiers": [
+            [
+                "99223",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 214.7
+    },
+    "20220503-PAVLOVA  CABRALES": {
+        "service_date": 20220503,
+        "patient_name": "PAVLOVA  CABRALES",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "76826",
+                []
+            ],
+            [
+                "76828",
+                []
+            ],
+            [
+                "93325",
+                []
+            ]
+        ],
+        "paid_amount": 350.87
+    },
+    "20210926-NBBOY  BIHARI": {
+        "service_date": 20210926,
+        "patient_name": "NBBOY  BIHARI",
+        "cpt_modifiers": [
+            [
+                "99223",
+                []
+            ],
+            [
+                "93306",
+                []
+            ]
+        ],
+        "paid_amount": 184.53
+    },
+    "20220725-LUCY  LENDALL": {
+        "service_date": 20220725,
+        "patient_name": "LUCY  LENDALL",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94640",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "94375",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "93308",
+                []
+            ]
+        ],
+        "paid_amount": 695.8
+    },
+    "20240816-LUCYLE  TUPPER": {
+        "service_date": 20240816,
+        "patient_name": "LUCYLE  TUPPER",
+        "cpt_modifiers": [
+            [
+                "99215",
+                []
+            ],
+            [
+                "93248",
+                []
+            ]
+        ],
+        "paid_amount": 132.83
+    },
+    "20210209-KADENCE  RILEY": {
+        "service_date": 20210209,
+        "patient_name": "KADENCE  RILEY",
+        "cpt_modifiers": [
+            [
+                "93268",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ]
+        ],
+        "paid_amount": 432.63
+    },
+    "20220614-JULIAN  CEJA": {
+        "service_date": 20220614,
+        "patient_name": "JULIAN  CEJA",
+        "cpt_modifiers": [
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93307",
+                []
+            ],
+            [
+                "93325",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99215",
+                []
+            ]
+        ],
+        "paid_amount": 98.48
+    },
+    "20240524-KYLE  TURNER": {
+        "service_date": 20240524,
+        "patient_name": "KYLE  TURNER",
+        "cpt_modifiers": [
+            [
+                "99211",
+                []
+            ]
+        ],
+        "paid_amount": 23.18
+    },
+    "20220524-AIDEN  HE-GOTTFCHALK": {
+        "service_date": 20220524,
+        "patient_name": "AIDEN  HE-GOTTFCHALK",
+        "cpt_modifiers": [
+            [
+                "93246",
+                []
+            ],
+            [
+                "93306",
+                []
+            ],
+            [
+                "93268",
+                []
+            ],
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 723.22
+    },
+    "20220606-JASON  SHRESTHA": {
+        "service_date": 20220606,
+        "patient_name": "JASON  SHRESTHA",
+        "cpt_modifiers": [
+            [
+                "93325",
+                []
+            ],
+            [
+                "93268",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93321",
+                []
+            ],
+            [
+                "93304",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ]
+        ],
+        "paid_amount": 664.16
+    },
+    "20220418-ALEENA  SAROSH": {
+        "service_date": 20220418,
+        "patient_name": "ALEENA  SAROSH",
+        "cpt_modifiers": [
+            [
+                "93304",
+                []
+            ],
+            [
+                "93320",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93325",
+                []
+            ]
+        ],
+        "paid_amount": 0.0
+    },
+    "20220426-MANASA  THIRUPPATHI": {
+        "service_date": 20220426,
+        "patient_name": "MANASA  THIRUPPATHI",
+        "cpt_modifiers": [
+            [
+                "93306",
+                []
+            ],
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "99205",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93015",
+                []
+            ],
+            [
+                "94680",
+                []
+            ],
+            [
+                "94200",
+                []
+            ],
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "94375",
+                []
+            ]
+        ],
+        "paid_amount": 535.36
+    },
+    "20240604-MEGHAN  MATOCK": {
+        "service_date": 20240604,
+        "patient_name": "MEGHAN  MATOCK",
+        "cpt_modifiers": [
+            [
+                "99211",
+                [
+                    "25"
+                ]
+            ],
+            [
+                "93246",
+                []
+            ]
+        ],
+        "paid_amount": 34.51
+    },
+    "20240627-LUCYLE  TUPPER": {
+        "service_date": 20240627,
+        "patient_name": "LUCYLE  TUPPER",
+        "cpt_modifiers": [
+            [
+                "93000",
+                [
+                    "59"
+                ]
+            ],
+            [
+                "93248",
+                []
+            ],
+            [
+                "99215",
+                [
+                    "25"
+                ]
+            ]
+        ],
+        "paid_amount": 151.42
+    },
+    "20220421-AIDEN  CABALLERO": {
+        "service_date": 20220421,
+        "patient_name": "AIDEN  CABALLERO",
+        "cpt_modifiers": [
+            [
+                "97802",
+                []
+            ],
+            [
+                "99215",
+                []
+            ]
+        ],
+        "paid_amount": 236.99
+    }
+}

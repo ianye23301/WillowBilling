@@ -1,0 +1,25 @@
+import { TailwindIndicator } from "@/components/ui/tailwind-indicator"
+import { Toaster } from "sonner"
+
+export const metadata = {
+  title: 'Willow',
+  description: 'Maximize your Medicare Reimbursement',
+}
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <html lang="en" suppressHydrationWarning={true}>
+      <body suppressHydrationWarning={true}>
+        {children}
+        <Toaster richColors/>
+        {/* <TailwindIndicator/> */}
+
+      </body>
+
+    </html>
+  )
+}

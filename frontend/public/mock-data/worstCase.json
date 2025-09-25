@@ -1,0 +1,50 @@
+{
+    "I50.9": {
+        "code": "I50.9",
+        "diagnosis_description": "Heart failure, unspecified",
+        "description": "The physician has diagnosed Emily Johnson with congestive heart failure. The patient presents with symptoms such as shortness of breath, fatigue, and edema in the lower extremities. An echocardiogram shows reduced ejection fraction, confirming the diagnosis of congestive heart failure.",
+        "short_summary": "Emily Johnson has been diagnosed with congestive heart failure, showing typical symptoms and confirmed by echocardiogram.",
+        "long_summary": "Emily Johnson, a 78-year-old female, has been diagnosed with congestive heart failure. She presented with progressive shortness of breath, especially during mild physical activity, fatigue, and swelling in her ankles and feet. Her medical history includes hypertension and atrial fibrillation. An echocardiogram revealed a reduced ejection fraction of 30%, confirming the diagnosis of heart failure with reduced ejection fraction (HFrEF). The patient has been started on appropriate medications and advised on lifestyle modifications suitable for her age.",
+        "quotes": [
+            "Patient reports increasing shortness of breath over the past few weeks, especially when performing daily activities.",
+            "Echocardiogram shows an ejection fraction of 30%, consistent with heart failure with reduced ejection fraction."
+        ],
+        "primary": true
+    },
+    "I10": {
+        "code": "I10",
+        "diagnosis_description": "Essential (primary) hypertension",
+        "description": "Emily Johnson has a long-standing history of hypertension, which is being managed with medication. This condition is likely contributing to her congestive heart failure.",
+        "short_summary": "Emily has essential hypertension, a risk factor for her congestive heart failure.",
+        "long_summary": "Emily Johnson has been diagnosed with essential hypertension for over 20 years. Her blood pressure has been challenging to control, often reading above 150/90 mmHg despite medication. This chronic hypertension has likely contributed to the development of her congestive heart failure by increasing the workload on her heart over time.",
+        "quotes": [
+            "Patient's blood pressure reading today is 158/92 mmHg, indicating suboptimal control.",
+            "We will adjust the antihypertensive medication regimen to better manage blood pressure and reduce cardiac strain, considering her age and other medications."
+        ],
+        "primary": false
+    },
+    "I48.91": {
+        "code": "I48.91",
+        "diagnosis_description": "Unspecified atrial fibrillation",
+        "description": "Emily Johnson has been diagnosed with atrial fibrillation, which complicates her heart failure management and increases her risk of stroke.",
+        "short_summary": "Emily has atrial fibrillation, complicating her heart condition.",
+        "long_summary": "Emily Johnson was diagnosed with atrial fibrillation 5 years ago. She is on anticoagulation therapy to reduce her stroke risk. The irregular heart rhythm of atrial fibrillation makes her heart failure more challenging to manage and increases her risk of thromboembolism. Her heart rate and rhythm are closely monitored as part of her overall cardiac care.",
+        "quotes": [
+            "ECG shows irregular rhythm consistent with atrial fibrillation, with a ventricular rate of 88 bpm.",
+            "We discussed the importance of adherence to anticoagulation therapy and regular INR checks."
+        ],
+        "primary": false
+    },
+    "E66.3": {
+        "code": "E66.3",
+        "diagnosis_description": "Overweight",
+        "description": "Emily Johnson is overweight, which exacerbates her congestive heart failure and increases her cardiovascular risk.",
+        "short_summary": "Emily is overweight, complicating her heart condition.",
+        "long_summary": "Emily Johnson has a BMI of 27.8 kg/m², placing her in the overweight category. Her excess weight is a risk factor for her congestive heart failure and complicates its management. Gentle weight loss through a heart-healthy diet and appropriate physical activity has been recommended as part of her treatment plan to reduce the strain on her heart and improve her overall cardiovascular health.",
+        "quotes": [
+            "Patient's current weight is 162 lbs, height 5'4\", resulting in a BMI of 27.8 kg/m².",
+            "We discussed a referral to a dietitian to develop a heart-healthy meal plan suitable for her age and condition."
+        ],
+        "primary": false
+    }
+}

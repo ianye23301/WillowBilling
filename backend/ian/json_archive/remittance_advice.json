@@ -1,0 +1,139 @@
+{
+    "payer": {
+        "name": "UMR SUTTERSELECT",
+        "id": "XV"
+    },
+    "payee": {
+        "name": "HEART OF THE VALLEY PEDIATRIC CARDIOLOGY",
+        "id": "FI"
+    },
+    "claims": [
+        {
+            "claim_id": "029482",
+            "status": "1",
+            "billed_amount": "1220.00",
+            "paid_amount": "456.84",
+            "payer_claim_control": "24249467271",
+            "services": [
+                {
+                    "procedure_code": "99215",
+                    "billed_amount": "350.00",
+                    "paid_amount": "160.84",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "169.16"
+                        },
+                        {
+                            "group_code": "PR",
+                            "reason_code": "3",
+                            "adjustment_amount": "20.00"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93325",
+                    "billed_amount": "302.00",
+                    "paid_amount": "30.80",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "271.20"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93321",
+                    "billed_amount": "128.00",
+                    "paid_amount": "33.00",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "95.00"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93242",
+                    "billed_amount": "40.00",
+                    "paid_amount": "14.85",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "25.15"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93010",
+                    "billed_amount": "100.00",
+                    "paid_amount": "10.56",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "89.44"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93005",
+                    "billed_amount": "0",
+                    "paid_amount": "7.92",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "42.08"
+                        },
+                        {
+                            "group_code": "OA",
+                            "reason_code": "94",
+                            "adjustment_amount": "-50.00"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93304",
+                    "billed_amount": "300.00",
+                    "paid_amount": "45.76",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "254.24"
+                        }
+                    ]
+                },
+                {
+                    "procedure_code": "93304",
+                    "billed_amount": "0",
+                    "paid_amount": "153.11",
+                    "adjustments": [
+                        {
+                            "group_code": "CO",
+                            "reason_code": "45",
+                            "adjustment_amount": "71.89"
+                        },
+                        {
+                            "group_code": "OA",
+                            "reason_code": "94",
+                            "adjustment_amount": "-225.00"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "payment_summary": {
+        "amount": "456.84",
+        "method": "ACH",
+        "trace_number": "20240919"
+    },
+    "transaction_date": "240917",
+    "transaction_time": "1109"
+}
