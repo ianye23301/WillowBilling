@@ -4,9 +4,6 @@ import twilio from 'twilio'
 // const accountSid = process.env.TWILIO_ACCOUNT_SID
 // const authToken = process.env.TWILIO_AUTH_TOKEN
 // const twilioNumber = process.env.TWILIO_PHONE_NUMBER
-const accountSid = "***REMOVED***"
-const authToken = "***REMOVED***"
-const twilioNumber = "+14403368851"
 
 const client = twilio(accountSid, authToken)
 

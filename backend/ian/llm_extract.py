@@ -6,8 +6,8 @@ import uuid  # Import the uuid library
 
 # Set your OpenAI API key and Supabase credentials
 client = OpenAI(api_key="***REMOVED***")
-SUPABASE_URL = 'https://okqwyrhqmgeezvexlohm.supabase.co'
-SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9rcXd5cmhxbWdlZXp2ZXhsb2htIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTcyNDQwNDgzNywiZXhwIjoyMDM5OTgwODM3fQ.iR8iEqlP5mpUXpB7elJqM3PcQ0fIUP-fQrvTBq2i2QQ"
+SUPABASE_URL = 'url'
+SUPABASE_KEY = "key"
 
 
 # Initialize Supabase client
