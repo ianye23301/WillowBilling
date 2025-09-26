@@ -5,7 +5,7 @@ import supabase
 import uuid  # Import the uuid library
 
 # Set your OpenAI API key and Supabase credentials
-client = OpenAI(api_key="***REMOVED***")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 SUPABASE_URL = 'url'
 SUPABASE_KEY = "key"
 
